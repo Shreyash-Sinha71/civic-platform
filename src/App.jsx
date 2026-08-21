@@ -17,14 +17,14 @@ export default function App() {
         
         <div className="nav-left-side">
           <img src="https://plus.unsplash.com/premium_photo-1666739388124-6c2889490aa7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bG9nbyUyMG9mJTIwZml4aW5nfGVufDB8fDB8fHww" alt="Corp Logo" className="nav-logo" />
-          <h1 className="nav-title">Public Grievance manager</h1>
+          <h1 className="nav-title">CivicLens</h1>
         </div>
 
         
         <div className="nav-right-side">
           
-          <button className="nav-tab">HOME</button>
-          <button className="login-btn">ADMIN_LOGIN</button>
+          <button className="nav-tab">Home</button>
+          <button className="login-btn">Admin Login</button>
           
           <button className="lang-icon-btn" title="Change Language">
             <img 
@@ -46,7 +46,7 @@ export default function App() {
           />
           <div className="image-overlay">
             <p>Track ongoing municipal projects,community infrastructure improvements,progress of filed requests and budget allocation.</p>
-            <button className="overlay-btn">File Complaint Report</button>
+            
           </div>
         </div>
         
@@ -58,7 +58,7 @@ export default function App() {
           />
           <div className="image-overlay">
             <p>Witnessing potholes? Help us fix those potholed roads faster.</p>
-            <button className="overlay-btn">File Complaint Report</button>
+            
           </div>
         </div>
         
@@ -70,7 +70,7 @@ export default function App() {
           />
           <div className="image-overlay">
             <p>Heavy rain and thunderstorms again brought poles down?Stay away and report immediately.</p>
-            <button className="overlay-btn">File Complaint Report</button>
+            
           </div>
         </div>
 
@@ -82,7 +82,7 @@ export default function App() {
           />
           <div className="image-overlay">
             <p>Request for immediate clearance of waterlogged streets at your location.</p>
-            <button className="overlay-btn">File Complaint Report</button>
+            
           </div>
         </div>
 
@@ -94,7 +94,7 @@ export default function App() {
           />
           <div className="image-overlay">
             <p>Request for immediate cleaning of garbage piles accumulation at a certain place..</p>
-            <button className="overlay-btn">File Complaint Report</button>
+            
           </div>
         </div>
       </section>
@@ -103,17 +103,17 @@ export default function App() {
         <h2 className="section-title">Civic Action Dashboard</h2>
         <div className="grid">
           
-          <button className="rect-design" style={{ backgroundColor: '#ff7062' }} onClick={() => setActiveDashboard('raise')}> 
+          <button className="rect-design" style={{ backgroundColor: '#f37a55' }} onClick={() => setActiveDashboard('raise')}> 
             <span className="icon">📝</span>
             <span className="cat-name">Raise Complaint</span>
           </button>
 
-          <button className="rect-design" style={{ backgroundColor: '#4facf7' }} onClick={() => setActiveDashboard('status')}> 
+          <button className="rect-design" style={{ backgroundColor: '#54a4e6' }} onClick={() => setActiveDashboard('status')}> 
             <span className="icon">🔍</span>
             <span className="cat-name">Check Status</span>
           </button>
 
-          <button className="rect-design" style={{ backgroundColor: '#20c997' }} onClick={() => setActiveDashboard('budget')}> 
+          <button className="rect-design" style={{ backgroundColor: '#20c5af' }} onClick={() => setActiveDashboard('budget')}> 
             <span className="icon">📊</span>
             <span className="cat-name">Budget Status</span>
           </button>
@@ -123,7 +123,7 @@ export default function App() {
             <span className="cat-name">Accomplishments</span>
           </button>
 
-          <button className="rect-design" style={{ backgroundColor: '#f5a623' }} onClick={() => setActiveDashboard('alerts')}> 
+          <button className="rect-design" style={{ backgroundColor: '#eba432f0' }} onClick={() => setActiveDashboard('alerts')}> 
             <span className="icon">🚨</span>
             <span className="cat-name">City Alerts</span>
           </button>

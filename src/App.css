@@ -19,7 +19,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: rgb(105, 180, 215); 
+  color: rgb(0, 0, 0); 
   text-decoration: solid;
   box-shadow: 0 2px 10px rgba(0,0,0,0.1);
 }
@@ -43,9 +43,9 @@ html, body {
   font-size: 1.5rem;
   font-weight: bolder;
   margin: 0;
-  text-transform: uppercase;
+  
   letter-spacing: 1px;
-  text-shadow: 1px 1px 2px rgb(87, 217, 243); 
+  text-shadow: 1px 1px 2px rgb(116, 116, 116); 
 }
 
 
@@ -57,8 +57,8 @@ html, body {
 .nav-tab {
   background: transparent;
   border: none;
-  color: rgb(105, 180, 215);
-  font-size: 1.2rem;
+  color: rgb(0, 0, 0);
+  font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
   padding: 5px 10px;
@@ -67,7 +67,7 @@ html, body {
 }
 
 .nav-tab:hover {
-  color: #95d2df;
+  color: #4349c3;
   text-decoration: none;
 }
 
@@ -78,8 +78,8 @@ html, body {
 }
 
 .login-btn {
-  background-color:rgb(177, 222, 243);
-  color: rgb(45, 53, 178);
+  background-color:rgb(94, 100, 103);
+  color: rgb(0, 0, 0);
   border: none;
   padding: 8px 20px;
   border-radius: 5px;
@@ -89,7 +89,7 @@ html, body {
 }
 
 .login-btn:hover {
-  background-color: rgb(247, 128, 128);
+  background-color: rgb(49, 48, 48);
 }
 
 .lang-icon-btn {
@@ -205,10 +205,10 @@ html, body {
 .category-section {
   padding: 60px 20px;
   text-align: center;
-  background-color: #accdee;
+  background-color: #b4cbe2;
 }
 .section-title {
-  color: rgb(238, 120, 105);
+  color: rgb(0, 0, 0);
   font-size: 3rem;
   margin-bottom: 40px;
   text-transform: uppercase;
