@@ -11,7 +11,7 @@ import AdminDashboard from './pages/AdminDashboard.jsx';
 import DepartmentIssues from './pages/DepartmentIssues.jsx';
 
 // Import Styles
-import './styles/landing.css'; 
+import './styles/Landing.css'; 
 
 export default function App() {
   return (

@@ -5,17 +5,17 @@ export default function MainLayout() {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Hide the navbar and footer if we are on the admin dashboard
+ 
   const isOfficerPage = location.pathname === '/officer';
 
   return (
     <div className="min-h-screen flex flex-col bg-[#c1dcf7]">
       
-      {/* --- TAILWIND NAVBAR --- */}
+      
       {!isOfficerPage && (
         <nav className="flex items-center justify-between px-8 py-4 bg-[#fff6ed]/80 shadow-md text-black">
           
-          {/* Left Side: Logo and Title */}
+          
           <div className="flex items-center gap-4">
             <img 
               src="https://plus.unsplash.com/premium_photo-1666739388124-6c2889490aa7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bG9nbyUyMG9mJTIwZml4aW5nfGVufDB8fDB8fHww" 
@@ -25,7 +25,7 @@ export default function MainLayout() {
             <h1 className="m-0 text-5xl font-extrabold tracking-wide drop-shadow-md">CivicLens</h1>
           </div>
 
-          {/* Right Side: Links and Profile */}
+          
           <div className="flex items-center gap-8">
             <button 
               className="px-2 py-1 text-lg font-bold bg-transparent transition-colors hover:text-[#95d2df]" 
@@ -51,12 +51,12 @@ export default function MainLayout() {
         </nav>
       )}
 
-      {/* --- PAGE CONTENT (HOME, ADMIN, ETC) INJECTS HERE --- */}
+     
       <main className="flex-grow">
         <Outlet />
       </main>
 
-      {/* --- TAILWIND FOOTER --- */}
+      
       {!isOfficerPage && (
         <footer className="bg-slate-800 text-slate-50 pt-16 px-5 pb-5 mt-16">
           <div className="flex justify-around flex-wrap gap-10 max-w-6xl mx-auto border-b border-slate-700 pb-10">

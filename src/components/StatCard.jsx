@@ -1,5 +1,5 @@
 import React from 'react';
-import { Icon } from './Icons';
+import { Icon } from './icons';
 
 export default function StatCard({ icon, title, value, iconBg }) {
   return (

@@ -1,5 +1,5 @@
 import React from 'react';
-import { CivicIllustration, ShieldIcon, LockIcon } from '../components/Icons';
+import { CivicIllustration, ShieldIcon, LockIcon } from '../components/icons';
 
 export default function OfficerLogin() {
   return (

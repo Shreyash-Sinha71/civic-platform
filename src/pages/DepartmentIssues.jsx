@@ -1,5 +1,5 @@
 import React from "react";
-import { BackIcon, ClipboardIcon, ImagePlaceholder, ChevronIcon } from '../components/Icons';
+import { BackIcon, ClipboardIcon, ImagePlaceholder, ChevronIcon } from '../components/icons';
 
 const issues = [
   {
