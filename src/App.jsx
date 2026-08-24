@@ -1,19 +1,20 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useState } from 'react';
 import './App.css';
 
 export default function App() {
   const [activeDashboard, setActiveDashboard] = useState(null);
+
   const dashboardColors = {
-    raise: '#ff7062',
-    status: '#4facf7',
-    budget: '#20c997',
+    raise: '#f37a55',
+    status: '#54a4e6',
+    budget: '#20c5af',
     accomplishments: '#a27bee',
-    alerts: '#f5a623'
+    alerts: '#eba432'
   };
+
   return (
   
-     
+     <div className="app"> 
       <nav className="navbar">
         
         <div className="nav-left-side">
