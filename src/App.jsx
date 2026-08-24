@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useState } from 'react';
 import './App.css';
 
@@ -11,7 +12,7 @@ export default function App() {
     alerts: '#f5a623'
   };
   return (
-  <div>
+  
      
       <nav className="navbar">
         
